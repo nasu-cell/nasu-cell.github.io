@@ -55,6 +55,23 @@ const slideImages = {
         "Assets/rues-2.png",
         "Assets/rues-3.png",
         "Assets/rues-4.png"
+    ],
+    colorhunters: [
+        "Assets/colorhunters-title.png",
+        "Assets/colorhunters-1.png",
+        "Assets/colorhunters-2.png"
+    ],
+    suika: [
+        "Assets/suika-title.png",
+        "Assets/suika-1.png"
+    ],
+    bossrush: [
+        "Assets/bossrush-title.png",
+        "Assets/bossrush-1.png",
+        "Assets/bossrush-2.png",
+        "Assets/bossrush-3.png",
+        "Assets/bossrush-4.png",
+        "Assets/bossrush-5.png"
     ]
 };
 
@@ -63,7 +80,10 @@ const slideIndexes = {
     smash: 0,
     athletic: 0,
     kawazu: 0,
-    rues: 0
+    rues: 0,
+    colorhunters: 0,
+    suika: 0,
+    bossrush: 0
 };
 
 

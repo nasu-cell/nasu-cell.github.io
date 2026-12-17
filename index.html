@@ -85,6 +85,33 @@
                     </button>
                 </article>
 
+                <article class="work-card">
+                    <h3>ColorHunters</h3>
+                    <img src="Assets/colorhunters-title.png" alt="ColorHuntersのタイトル画像" class="game-thumbnail">
+                    <p>個人制作｜オンライン対戦陣取りアクション</p>
+                    <button class="detail-button" onclick="openModal('colorhunters-modal')">
+                        詳細を見る
+                    </button>
+                </article>
+
+                <article class="work-card">
+                    <h3>自作スイカゲーム</h3>
+                    <img src="Assets/suika-title.png" alt="自作スイカゲームのタイトル画像" class="game-thumbnail">
+                    <p>個人制作｜2D物理パズル</p>
+                    <button class="detail-button" onclick="openModal('suika-modal')">
+                        詳細を見る
+                    </button>
+                </article>
+
+                <article class="work-card">
+                    <h3>ボスラッシュ</h3>
+                    <img src="Assets/bossrush-title.png" alt="ボスラッシュのタイトル画像" class="game-thumbnail">
+                    <p>個人制作｜2Dボスバトルアクション</p>
+                    <button class="detail-button" onclick="openModal('bossrush-modal')">
+                        詳細を見る
+                    </button>
+                </article>
+
             </div>
         </section>
 
@@ -104,6 +131,7 @@
             <ul>
                 <li>Unity</li>
                 <li>Photon Fusion 2</li>
+                <li>UniTask</li>
             </ul>
 
             <h3>バージョン管理</h3>
@@ -434,6 +462,180 @@
                 GitHub：
                 <a href="https://github.com/miyasin0422/RuesMother" target="_blank" rel="noopener noreferrer">
                     https://github.com/miyasin0422/RuesMother
+                </a>
+            </p>
+        </div>
+    </div>
+
+    <!-- ColorHunters -->
+    <div id="colorhunters-modal" class="modal" onclick="closeModal('colorhunters-modal')">
+        <div class="modal-content" onclick="event.stopPropagation()">
+
+            <button class="close-button" onclick="closeModal('colorhunters-modal')" aria-label="閉じる">×</button>
+
+            <h2>ColorHunters</h2>
+
+            <div class="slider">
+                <button class="slider-button" onclick="changeSlide('colorhunters', -1)" aria-label="前の画像">❮</button>
+
+                <div class="slider-window">
+                    <img id="colorhunters-slide" src="Assets/colorhunters-title.png" alt="ColorHuntersのゲーム画面" class="gallery-image">
+                </div>
+
+                <button class="slider-button" onclick="changeSlide('colorhunters', 1)" aria-label="次の画像">❯</button>
+            </div>
+
+            <p id="colorhunters-slide-counter" class="slide-counter">1 / 3</p>
+
+            <h3>作品概要</h3>
+            <p>
+                ステージのタイルを自分の色で塗り広げ、制限時間内に
+                より多くの面積を獲得した方が勝つ、1対1のオンライン対戦ゲームです。
+                攻撃やアイテムで相手を妨害しながら陣地を奪い合います。現在も制作を続けています。
+            </p>
+
+            <h3>基本情報</h3>
+            <ul>
+                <li>制作形態：個人制作（オンライン化はAIを活用）</li>
+                <li>使用技術：Unity / C# / Photon Fusion 2 / UniTask</li>
+                <li>ジャンル：3Dオンライン対戦陣取りアクション</li>
+            </ul>
+
+            <h3>自分で実装した機能・工夫</h3>
+            <ul>
+                <li>プレイヤーの移動・ダッシュ・ジャンプと状態管理</li>
+                <li>パンチ・チャージショット・地雷の3種類の攻撃</li>
+                <li>足元のタイルを塗る仕組みとアイテム効果</li>
+            </ul>
+            <p>
+                チャージショットは、溜めるほど威力だけでなく撃った後の隙も大きくなるようにし、
+                すぐ撃つか、隙を覚悟して溜めるかの駆け引きを作りました。
+            </p>
+
+            <h3>オンライン化での取り組み</h3>
+            <p>
+                自作のオフライン版をもとに、オンライン化のコードは主にAI（Claude）を使って実装しました。
+                動作を確認しながら、値の共有とRPCの使い分けなど、同期の仕組みを学んでいます。
+            </p>
+
+            <h3>ソースコード</h3>
+            <p>
+                GitHub：
+                <a href="https://github.com/nasu-cell/Color-Hunters" target="_blank" rel="noopener noreferrer">
+                    https://github.com/nasu-cell/Color-Hunters
+                </a>
+            </p>
+        </div>
+    </div>
+
+    <!-- 自作スイカゲーム -->
+    <div id="suika-modal" class="modal" onclick="closeModal('suika-modal')">
+        <div class="modal-content" onclick="event.stopPropagation()">
+
+            <button class="close-button" onclick="closeModal('suika-modal')" aria-label="閉じる">×</button>
+
+            <h2>自作スイカゲーム</h2>
+
+            <div class="slider">
+                <button class="slider-button" onclick="changeSlide('suika', -1)" aria-label="前の画像">❮</button>
+
+                <div class="slider-window">
+                    <img id="suika-slide" src="Assets/suika-title.png" alt="自作スイカゲームのゲーム画面" class="gallery-image">
+                </div>
+
+                <button class="slider-button" onclick="changeSlide('suika', 1)" aria-label="次の画像">❯</button>
+            </div>
+
+            <p id="suika-slide-counter" class="slide-counter">1 / 2</p>
+
+            <h3>作品概要</h3>
+            <p>
+                同じフルーツ同士をぶつけて合体させ、より大きなフルーツを作る
+                2D物理パズルゲームです。容器からあふれないように落とす位置を選び、
+                ハイスコアを目指します。
+            </p>
+
+            <h3>基本情報</h3>
+            <ul>
+                <li>制作形態：個人制作</li>
+                <li>制作期間：2日間</li>
+                <li>使用技術：Unity / C# / UniTask</li>
+                <li>ジャンル：2D物理落ち物パズル</li>
+            </ul>
+
+            <h3>実装した機能・工夫</h3>
+            <ul>
+                <li>物理演算を利用したフルーツの落下と合体</li>
+                <li>合体後の大きさに応じたスコア加算</li>
+                <li>次に落とすフルーツの表示</li>
+                <li>ゲームオーバー判定とリスタート</li>
+            </ul>
+            <p>
+                衝突時の処理は両方のフルーツで呼ばれるため、合体中かどうかをフラグで管理し、
+                1組から2個のフルーツが生成されないようにしました。
+            </p>
+
+            <h3>ソースコード</h3>
+            <p>
+                GitHub：
+                <a href="https://github.com/nasu-cell/Fruit-Game" target="_blank" rel="noopener noreferrer">
+                    https://github.com/nasu-cell/Fruit-Game
+                </a>
+            </p>
+        </div>
+    </div>
+
+    <!-- ボスラッシュ -->
+    <div id="bossrush-modal" class="modal" onclick="closeModal('bossrush-modal')">
+        <div class="modal-content" onclick="event.stopPropagation()">
+
+            <button class="close-button" onclick="closeModal('bossrush-modal')" aria-label="閉じる">×</button>
+
+            <h2>ボスラッシュ</h2>
+
+            <div class="slider">
+                <button class="slider-button" onclick="changeSlide('bossrush', -1)" aria-label="前の画像">❮</button>
+
+                <div class="slider-window">
+                    <img id="bossrush-slide" src="Assets/bossrush-title.png" alt="ボスラッシュのゲーム画面" class="gallery-image">
+                </div>
+
+                <button class="slider-button" onclick="changeSlide('bossrush', 1)" aria-label="次の画像">❯</button>
+            </div>
+
+            <p id="bossrush-slide-counter" class="slide-counter">1 / 6</p>
+
+            <h3>作品概要</h3>
+            <p>
+                剣・魔法・回避を使い分けてボスと1対1で戦う、
+                2D横スクロールのボスバトルアクションです。
+                現在は巨大スライムとの戦いを実装しており、今後ボスを増やしていく予定です。
+            </p>
+
+            <h3>基本情報</h3>
+            <ul>
+                <li>制作形態：個人制作</li>
+                <li>制作期間：3日間</li>
+                <li>使用技術：Unity / C# / UniTask</li>
+                <li>ジャンル：2D横スクロールアクション</li>
+            </ul>
+
+            <h3>実装した機能・工夫</h3>
+            <ul>
+                <li>剣・魔法弾・回避などのプレイヤー操作</li>
+                <li>踏みつけ・スライム弾・分裂などのボスの攻撃</li>
+                <li>距離や残りHPに応じて変化するボスの行動AI</li>
+            </ul>
+            <p>
+                ボスの「次の行動を決める処理」と「実際に動かす処理」を分けて設計し、
+                行動の調整や、今後のボスの追加がしやすい構成にしました。
+            </p>
+
+            <h3>ソースコード</h3>
+            <p>
+                GitHub：
+                <a href="https://github.com/nasu-cell/Boss-Battle" target="_blank" rel="noopener noreferrer">
+                    https://github.com/nasu-cell/Boss-Battle
                 </a>
             </p>
         </div>
